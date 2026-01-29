@@ -8,6 +8,8 @@
 
 Use this template to bootstrap the creation of a TypeScript action. :rocket:
 
+<!-- Dummy test change for PR verification -->
+
 This template includes compilation support, tests, a validation workflow,
 publishing, and versioning guidance.
 
